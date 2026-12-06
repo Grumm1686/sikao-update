@@ -1,10 +1,1 @@
-{
-  "version": "4.55",
-  "note": "4.55：音乐只保留本地，去掉 B站与网易云",
-  "size": 88030170,
-  "urls": [
-    "https://gh-proxy.com/https://github.com/Grumm1686/sikao-update/releases/download/v4.55/app-4.55.apk",
-    "https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v4.55/app-4.55.apk",
-    "https://github.com/Grumm1686/sikao-update/releases/download/v4.55/app-4.55.apk"
-  ]
-}
+{"version":"5.07","note":"电子上坟坟地模式与点火音效","size":138975621,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v5.07/app-5.07.apk","https://github.com/Grumm1686/sikao-update/releases/download/v5.07/app-5.07.apk"]}
