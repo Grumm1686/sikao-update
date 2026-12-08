@@ -1,1 +1,1 @@
-{"version":"5.40","note":"自定义事件字段兼容(text/yesT/noT)；新增连续事件运行器(按节点走,到收尾回随机)","size":147499168,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v5.40/app-5.40.apk","https://github.com/Grumm1686/sikao-update/releases/download/v5.40/app-5.40.apk"]}
+{"version":"5.41","note":"自定义事件读取兜底(内容/选项缺省),保留 nodes 让连续事件进运行器","size":147499168,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v5.41/app-5.41.apk","https://github.com/Grumm1686/sikao-update/releases/download/v5.41/app-5.41.apk"]}
