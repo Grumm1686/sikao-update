@@ -1,1 +1,1 @@
-{"version":"5.47","note":"金手指内置id不再加前缀;编辑保存点头/摇头内容;节点可设不继续就此结束","size":147499168,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v5.47/app-5.47.apk","https://github.com/Grumm1686/sikao-update/releases/download/v5.47/app-5.47.apk"]}
+{"version":"5.48","note":"连续事件 next.yes=null 挡住 nextY 导致点完就退出；节点保存后立即重画连线","size":147499168,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v5.48/app-5.48.apk","https://github.com/Grumm1686/sikao-update/releases/download/v5.48/app-5.48.apk"]}
