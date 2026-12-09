@@ -1,1 +1,1 @@
-{"version":"5.48","note":"连续事件 next.yes=null 挡住 nextY 导致点完就退出；节点保存后立即重画连线","size":147499168,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v5.48/app-5.48.apk","https://github.com/Grumm1686/sikao-update/releases/download/v5.48/app-5.48.apk"]}
+{"version":"5.49","note":"连续事件改为纯连线编辑：连线时弹窗选点头/摇头,下拉去掉","size":147499168,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v5.49/app-5.49.apk","https://github.com/Grumm1686/sikao-update/releases/download/v5.49/app-5.49.apk"]}
