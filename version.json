@@ -1,1 +1,1 @@
-{"version":"5.56","note":"断线没保存：dcTreeSave 要传事件对象；节点编辑弹窗延迟避免被同一次点击关掉；画布不再裁掉贴边节点","size":147499168,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v5.56/app-5.56.apk","https://github.com/Grumm1686/sikao-update/releases/download/v5.56/app-5.56.apk"]}
+{"version":"5.57","note":"连续事件首节点点头/摇头内容回退到事件级；条件判断兼容字符串形式的 cond/condOp","size":147499168,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v5.57/app-5.57.apk","https://github.com/Grumm1686/sikao-update/releases/download/v5.57/app-5.57.apk"]}
