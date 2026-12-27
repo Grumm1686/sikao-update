@@ -1,1 +1,1 @@
-{"version":"6.55","note":"开窍大典背景：所有背景图统一改为左右翻转衔接；换下一张图时整屏叠化过渡","size":199188693,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v6.55/app-6.55.apk","https://github.com/Grumm1686/sikao-update/releases/download/v6.55/app-6.55.apk"]}
+{"version":"6.56","note":"开窍大典：背景左右翻转衔接改为设备像素整数平铺+1px重叠，接缝黑线消除；源图裁掉1px暗边。","size":199188693,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v6.56/app-6.56.apk","https://github.com/Grumm1686/sikao-update/releases/download/v6.56/app-6.56.apk"]}
