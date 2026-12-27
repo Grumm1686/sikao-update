@@ -1,1 +1,1 @@
-{"version":"6.56","note":"开窍大典：背景左右翻转衔接改为设备像素整数平铺+1px重叠，接缝黑线消除；源图裁掉1px暗边。","size":199188693,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v6.56/app-6.56.apk","https://github.com/Grumm1686/sikao-update/releases/download/v6.56/app-6.56.apk"]}
+{"version":"6.57","note":"开窍大典：弹幕避让补上左上角血条/连续步数条，并改为全屏网格扫描选位，不再刷到 HUD 上。","size":199188693,"urls":["https://ghproxy.net/https://github.com/Grumm1686/sikao-update/releases/download/v6.57/app-6.57.apk","https://github.com/Grumm1686/sikao-update/releases/download/v6.57/app-6.57.apk"]}
